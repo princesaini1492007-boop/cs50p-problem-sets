@@ -27,8 +27,6 @@ def main():
 
     if item in fruits:
         print(f"Calories: {fruits[item]}")
-    else:
-        print(None)
 
 if __name__ == "__main__":
     main()
