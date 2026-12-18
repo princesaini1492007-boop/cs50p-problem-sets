@@ -1,4 +1,3 @@
-cd pset2
 # CS50 Camel Problem Set
 camel = input("camelCase: ")
 snake = ""
