@@ -1,10 +1,11 @@
 #Cs 50 Grocey problem set
+# Cs 50 Grocery problem set
 def main():
     grocery = {}
 
     while True:
         try:
-            item = input("Item:").strip().upper()
+            item = input().strip().upper()
             if item:
                 grocery[item] = grocery.get(item, 0) + 1
         except EOFError:
